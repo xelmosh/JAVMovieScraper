@@ -13,7 +13,7 @@ JAVMovieScraper is a Java Swing program to scrape English [Kodi](http://kodi.tv/
 * Tokyo Hot
 * 1pondo
 * HEYZO
-* American adult DVDs
+* American adult DVDs 
 * Data18.com
 
 Adult dvds informations are searched on:
